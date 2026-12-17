@@ -185,15 +185,4 @@ Contributions are welcome!
 
 ---
 
-## 🐜 License
 
-This project is licensed under the MIT License.  
-See `LICENSE` for details.
-
----
-
-## 💬 Questions or Feedback?
-
-Feel free to open an issue or reach out via email if you have questions about the project, suggestions for improvements, or just want to say hi!
-
-Enjoy analyzing basketball footage with automatic detection and tracking!
